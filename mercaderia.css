@@ -1,0 +1,246 @@
+.inventory-main {
+  padding: 2.5rem 0 3.75rem;
+  min-height: calc(100vh - 140px);
+}
+
+.inventory-header {
+  max-width: 650px;
+  margin-bottom: 2rem;
+}
+
+.inventory-header h1 {
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+  margin-bottom: 0.5rem;
+}
+
+.inventory-header p {
+  margin: 0;
+  color: var(--texto-secundario);
+}
+
+.inventory-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.panel-card {
+  background-color: var(--surface-almacen);
+  border: 1px solid var(--borde-suave);
+  border-radius: var(--radius-lg);
+  padding: 1.65rem;
+  box-shadow: var(--shadow-soft);
+}
+
+.panel-card h2 {
+  font-size: 1.35rem;
+  margin-bottom: 1.15rem;
+  color: var(--color-primario);
+}
+
+/* Formulario */
+.mercaderia-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--texto-principal);
+}
+
+.form-group input {
+  width: 100%;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: var(--texto-principal);
+  background-color: var(--bg-almacen);
+  border: 1.5px solid var(--borde-suave);
+  border-radius: 10px;
+  padding: 0.7rem 0.85rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: #93897E;
+}
+
+.form-group input:focus {
+  outline: none;
+  background-color: #FFFFFF;
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 3px rgba(47, 82, 51, 0.14);
+}
+
+.form-feedback {
+  margin: 0;
+  min-height: 1.2rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-secundario);
+}
+
+.btn-full {
+  width: 100%;
+}
+
+/* Encabezado y tabla */
+.table-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.15rem;
+  flex-wrap: wrap;
+}
+
+.table-top h2 {
+  margin-bottom: 0.2rem;
+}
+
+.table-subtitle {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--texto-secundario);
+}
+
+.count-badge {
+  background-color: var(--surface-alt);
+  border: 1px solid var(--borde-suave);
+  color: var(--color-primario);
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--borde-suave);
+  border-radius: var(--radius-md);
+}
+
+.mercaderia-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 520px;
+  background-color: var(--surface-almacen);
+}
+
+.mercaderia-table thead {
+  background-color: var(--surface-alt);
+}
+
+.mercaderia-table th {
+  text-align: left;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--texto-secundario);
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--borde-suave);
+}
+
+.mercaderia-table td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--borde-suave);
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+.mercaderia-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.mercaderia-table tbody tr:hover {
+  background-color: rgba(242, 235, 217, 0.45);
+}
+
+.col-precio {
+  text-align: right !important;
+  white-space: nowrap;
+}
+
+.precio-valor {
+  font-weight: 700;
+  color: var(--color-primario);
+}
+
+.col-acciones {
+  text-align: center !important;
+  width: 120px;
+}
+
+.btn-delete {
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--color-secundario);
+  background-color: rgba(184, 93, 40, 0.1);
+  border: 1px solid rgba(184, 93, 40, 0.3);
+  border-radius: 8px;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-delete:hover {
+  background-color: var(--color-secundario);
+  color: #FFFDF9;
+}
+
+/* Estado vacío */
+.empty-state {
+  text-align: center;
+  padding: 2.2rem 1rem;
+  border: 1.5px dashed var(--borde-suave);
+  border-radius: var(--radius-md);
+  margin-top: 1rem;
+  background-color: var(--bg-almacen);
+}
+
+.empty-state p {
+  margin: 0 0 0.35rem;
+  font-weight: 700;
+  color: var(--texto-principal);
+}
+
+.empty-state span {
+  font-size: 0.9rem;
+  color: var(--texto-secundario);
+}
+
+.hidden {
+  display: none;
+}
+
+.back-link {
+  font-weight: 600;
+  color: var(--color-primario);
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .inventory-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .panel-card {
+    padding: 1.2rem;
+  }
+}

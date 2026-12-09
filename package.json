@@ -1,0 +1,16 @@
+{
+  "name": "despensa-enzo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "mercaderia.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}

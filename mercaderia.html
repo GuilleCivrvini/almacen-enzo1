@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión de Mercadería | Almacén Enzo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="mercaderia.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Inicio Almacén Enzo">
+        <span class="brand-badge">AE</span>
+        <span class="brand-name">Almacén Enzo</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html" class="nav-link">Inicio</a>
+        <a href="index.html#categorias" class="nav-link">Rubros</a>
+        <a href="index.html#nosotros" class="nav-link">El Almacén</a>
+        <a href="mercaderia.html" class="nav-link nav-cta active">Gestión de Mercadería</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="inventory-main">
+    <div class="container">
+      <div class="inventory-header">
+        <span class="eyebrow">Panel de Inventario</span>
+        <h1>Control de Mercadería</h1>
+        <p>
+          Registrá productos secos y frescos con su marca y precio de venta. Los
+          cambios se guardan automáticamente en este navegador.
+        </p>
+      </div>
+
+      <div class="inventory-layout">
+        <section class="panel-card" aria-labelledby="form-title">
+          <h2 id="form-title">Ingresar Producto</h2>
+          <form id="form-mercaderia" class="mercaderia-form" novalidate>
+            <div class="form-group">
+              <label for="producto">Producto</label>
+              <input
+                type="text"
+                id="producto"
+                name="producto"
+                placeholder="Ej. Yerba Mate Suave 1kg"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="marca">Marca</label>
+              <input
+                type="text"
+                id="marca"
+                name="marca"
+                placeholder="Ej. Playadito"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="precio">Precio ($)</label>
+              <input
+                type="number"
+                id="precio"
+                name="precio"
+                placeholder="Ej. 4250.00"
+                min="0"
+                step="0.01"
+                required
+              />
+            </div>
+
+            <p id="form-feedback" class="form-feedback" role="alert" aria-live="polite"></p>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Agregar a la lista
+            </button>
+          </form>
+        </section>
+
+        <section class="panel-card" aria-labelledby="table-title">
+          <div class="table-top">
+            <div>
+              <h2 id="table-title">Mercadería Cargada</h2>
+              <p class="table-subtitle">Listado actualizado en tiempo real</p>
+            </div>
+            <span id="contador-items" class="count-badge">0 productos</span>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="mercaderia-table">
+              <thead>
+                <tr>
+                  <th>Producto</th>
+                  <th>Marca</th>
+                  <th class="col-precio">Precio</th>
+                  <th class="col-acciones">Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="tabla-mercaderia-body"></tbody>
+            </table>
+          </div>
+
+          <div id="estado-vacio" class="empty-state">
+            <p>Todavía no hay mercadería cargada.</p>
+            <span>Completá el formulario para registrar el primer producto de Almacén Enzo.</span>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Almacén Enzo</strong> · Sistema interno de mercadería.</p>
+      <a href="index.html" class="back-link">← Volver a la página principal</a>
+    </div>
+  </footer>
+
+  <script src="mercaderia.js"></script>
+</body>
+</html>
