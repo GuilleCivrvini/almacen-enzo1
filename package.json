@@ -1,15 +1,18 @@
 {
   "name": "despensa-enzo",
   "version": "1.0.0",
-  "description": "",
+  "description": "Landing page y gestión de mercadería para Despensa Enzo",
   "main": "mercaderia.js",
+  "type": "module",
   "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
   "devDependencies": {
     "vite": "^8.4.2"
   }
